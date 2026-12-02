@@ -80,6 +80,7 @@ button, .button {
 }
 
 img {
+  
   max-width: 100%;
   height: auto;
 }
@@ -88,4 +89,14 @@ footer {
   text-align: center;
   padding: 25px;
   border-top: 3px double #c9a34e;
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("rose_frame.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    z-index: 10;
 }
