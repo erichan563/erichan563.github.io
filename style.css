@@ -90,18 +90,3 @@ footer {
   padding: 25px;
   border-top: 3px double #c9a34e;
 }
-body {
-    background-image:
-        url("rose_frame.png"),
-        linear-gradient(
-            135deg,
-            #f5a49b,
-            #ffe3df,
-            #ffffff,
-            #ffe3df
-        );
-    background-size: 100% 100%, cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: scroll;
-}
