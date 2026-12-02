@@ -90,34 +90,18 @@ footer {
   padding: 25px;
   border-top: 3px double #c9a34e;
 }
-body::before,
-body::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    width: 100%;
-    height: 30vw;
-    background-image: url("rose_frame.png");
-    background-size: 100% auto;
-    background-repeat: no-repeat;
-    pointer-events: none;
-    z-index: 0;
-}
-
-body::before {
-    top: 0;
-    background-position: top center;
-}
-
-body::after {
-    bottom: 0;
-    background-position: bottom center;
-}
-
-header, main, footer {
-    position: relative;
-    z-index: 1;
-}
 body {
-    position: relative;
+    background-image:
+        url("rose_frame.png"),
+        linear-gradient(
+            135deg,
+            #f5a49b,
+            #ffe3df,
+            #ffffff,
+            #ffe3df
+        );
+    background-size: 100% 100%, cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
 }
