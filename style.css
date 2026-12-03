@@ -90,3 +90,47 @@ footer {
   padding: 25px;
   border-top: 3px double #c9a34e;
 }
+.site-menu {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 100;
+}
+
+.site-menu summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 28px;
+    color: #800020;
+    background: #fff5f3;
+    border: 1px solid #c7a35a;
+    border-radius: 8px;
+    padding: 5px 12px;
+}
+
+.site-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.site-menu nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 230px;
+    background: #fff5f3;
+    border: 1px solid #c7a35a;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.site-menu nav a {
+    display: block;
+    padding: 14px;
+    color: #800020;
+    text-decoration: none;
+    border-bottom: 1px solid #e8d3ad;
+}
+
+.site-menu nav a:last-child {
+    border-bottom: none;
+}
