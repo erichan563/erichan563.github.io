@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お問い合わせ｜えるの描き紡ぐ色恋物語</title>
+    <link rel="stylesheet" href="style.css?v=7">
+    <style>
+        .contact-form {
+            text-align: left;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .contact-form label {
+            display: block;
+            margin-top: 20px;
+            margin-bottom: 8px;
+            color: #800020;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            border: 1px solid #c9a45c;
+            border-radius: 8px;
+            background: #fffafa;
+            font-size: 16px;
+            font-family: inherit;
+        }
+        .contact-form textarea {
+            min-height: 180px;
+            resize: vertical;
+        }
+        .contact-form button {
+            display: block;
+            margin: 25px auto;
+            padding: 12px 40px;
+            background: #800020;
+            color: white;
+            border: 2px solid #c9a45c;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<details class="site-menu">
+    <summary aria-label="メニュー">☰</summary>
+    <nav>
+        <a href="index.html">ホーム</a>
+        <a href="profile.html">作家プロフィール</a>
+        <a href="books.html">書籍情報・購入案内</a>
+        <a href="history.html">活動履歴</a>
+        <a href="music.html">オリジナル楽曲紹介</a>
+        <a href="gallery.html">ギャラリー</a>
+        <a href="contact.html">お問い合わせ</a>
+        <a href="links.html">SNS・各種リンク</a>
+    </nav>
+</details>
+
+<header>
+    <img src="symbol_icon.png" alt="シンボルマーク" width="150">
+    <h1>えるの描き紡ぐ色恋物語</h1>
+    <p>Official site</p>
+</header>
+
+<main>
+    <section>
+        <h2>お問い合わせ</h2>
+        <p>お問い合わせは、以下のフォームよりお願いいたします。</p>
+
+        <form class="contact-form"
+              action="https://formspree.io/f/xyejgygy"
+              method="POST">
+
+            <label for="name">お名前（ニックネーム可）</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">メールアドレス</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="subject">お問い合わせ件名</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">お問い合わせ内容</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <p style="font-size:12px;">
+                ご入力いただいた個人情報は、お問い合わせへの対応のために使用いたします。
+            </p>
+
+            <button type="submit">送信する</button>
+
+        </form>
+    </section>
+
+    <p><a class="button" href="index.html">ホームへ戻る</a></p>
+</main>
+
+<footer>
+    <p>© 2026 える</p>
+</footer>
+
+</body>
+</html>
